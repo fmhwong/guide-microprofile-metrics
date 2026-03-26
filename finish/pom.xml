@@ -101,6 +101,23 @@
           </systemPropertyVariables>
         </configuration>
       </plugin>
+      <plugin>
+        <groupId>org.openrewrite.maven</groupId>
+        <artifactId>rewrite-maven-plugin</artifactId>
+        <version>5.20.0</version>
+        <configuration>
+          <activeRecipes>
+            <recipe>io.openliberty.guides.openrewrite.MicroProfileMetricsToTelemetryRecipe</recipe>
+          </activeRecipes>
+        </configuration>
+        <dependencies>
+          <dependency>
+            <groupId>io.openliberty.guides</groupId>
+            <artifactId>microprofile-metrics-to-telemetry-recipe</artifactId>
+            <version>1.0.0</version>
+          </dependency>
+        </dependencies>
+      </plugin>
     </plugins>
   </build>
 </project>
